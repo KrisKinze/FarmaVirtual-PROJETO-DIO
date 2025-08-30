@@ -6,15 +6,15 @@ O FarmaVirtual é um projeto de estudo focado no desenvolvimento de uma platafor
 
 ## O que contém este repositório
 
-Este repositório contém principalmente o **modelo-relatorio.md**, que é um relatório técnico documentando a implementação de 3 serviços AWS para criar a plataforma de farmácia virtual:
+Este repositório contém principalmente o **modelo-relatiorio.md**, que é um relatório técnico documentando a implementação de 3 serviços AWS para criar a plataforma de farmácia virtual:
 
 - **Amazon S3 e CloudFront** - Para hospedagem e distribuição do site
 - **AWS Lambda e API Gateway** - Para processamento de dados e APIs
 - **AWS Cognito e DynamoDB** - Para autenticação e armazenamento de dados
 
-## Sobre o modelo-relatorio.md
+## Sobre o arquivo principal
 
-O arquivo `modelo-relatorio.md` é um documento que apresenta:
+O arquivo `modelo-relatiorio.md` é o documento principal que apresenta:
 - Introdução e objetivos do projeto
 - Descrição detalhada das 3 etapas de implementação
 - Conclusões sobre os benefícios obtidos
@@ -30,9 +30,9 @@ Atualmente este repositório contém apenas a documentação e planejamento do p
 
 ```
 farmavirtual/
-├── modelo-relatorio.md    # Relatório principal do projeto
-├── README.md             # Este arquivo
-└── outros arquivos...    # Documentação complementar
+├── modelo-relatiorio.md      # Relatório principal do projeto
+├── relatorio-FarmaVirtual.md # Versão complementar do relatório
+├── README.md                 # Este arquivo
 ```
 
 ## Objetivo Educacional
